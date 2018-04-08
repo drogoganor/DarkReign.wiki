@@ -1,0 +1,25 @@
+The original Dark Reign had several features that were quite unique. This page is intended to document these features for those unfamiliar with Dark Reign. Each of these features will need to be implemented at some point if this mod is to work like the original game.
+
+### Building construction using Construction Rigs
+
+Building in the original had you pick a building from the build palette, place it, and having the rig move to the site and begin building - much like Starcraft or Warcraft.
+
+OpenRA doesn't really support this yet. Instead for the DR mod, we have a single, tough Construction Rig that can build and acts as a mobile base provider. Much like a commander in TA or Supcom.
+
+### Water and Taelon resources
+
+Resources in the original game were credits, water, and taelon. Water and Taelon have their own bars, and when the player fills up either bar, they get ~3000 credits.
+
+In OpenRA, we just deposit these resources directly as credits.
+
+### Tile elevation
+
+A unique feature of DR, the map also had an elevation layer. Firing from an elevated position had stat benefits. It was also used for line of sight calculations.
+
+### No line of sight fog reveal
+
+DR has a unique way of calculating view through the fog. It considers trees, rocks, etc. and also elevation.
+
+### Tile masking
+
+DR used masks to combine two tile types together as a transition tile. OpenRA doesn't support this yet.
