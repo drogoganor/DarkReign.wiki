@@ -19,12 +19,18 @@ In OpenRA, we just deposit these resources directly as credits.
 
 ### Tile elevation
 
+![Elevation example with shadows](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drelevation.jpg)
+
 A unique feature of DR, the map also had an elevation layer. Firing from an elevated position had stat benefits. It was also used for line of sight calculations.
 
 ### No line of sight fog reveal
 
+![DR line of sight](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drlos.jpg)
+
 DR has a unique way of calculating view through the fog. It considers trees, rocks, etc. and also elevation.
 
 ### Tile masking
+
+![DR tile masking 1](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/masking.jpg) ![no masking](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/masking2.jpg)
 
 DR used masks to combine two tile types together as a transition tile. OpenRA doesn't support this yet.
