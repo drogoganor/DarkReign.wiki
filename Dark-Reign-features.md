@@ -34,3 +34,9 @@ DR has a unique way of calculating view through the fog. It considers trees, roc
 ![DR tile masking 1](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/masking.jpg) ![no masking](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/masking2.jpg)
 
 DR used masks to combine two tile types together as a transition tile. OpenRA doesn't support this yet. The DR [.TIL format](https://github.com/drogoganor/DarkReign/wiki/The-.TIL-format) is currently not decoded, so we don't have the source files to work with.
+
+### Unit orders menu
+
+![DR unit command menu](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drcommandmenu.jpg)
+
+DR had a sophisticated unit orders menu (leftmost).  OpenRA has a few of these features like unit command queueing and attack stances, but DR takes it a step further with a 3x3 behavior settings matrix, and distinct Scout, Harass, and Search & Destroy orders.
