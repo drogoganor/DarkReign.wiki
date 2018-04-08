@@ -33,7 +33,7 @@ DR has a unique way of calculating view through the fog. It considers trees, roc
 
 ![DR tile masking 1](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/masking.jpg) ![no masking](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/masking2.jpg)
 
-DR used masks to combine two tile types together as a transition tile. OpenRA doesn't support this yet. The DR [.TIL format](https://github.com/drogoganor/DarkReign/wiki/The-.TIL-format) is currently not decoded, so we don't have the source files to work with.
+DR used masks to combine two tile types together as transition tiles. OpenRA doesn't support this yet.
 
 ### Unit orders menu
 
