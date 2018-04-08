@@ -1,6 +1,6 @@
 Welcome to the Dark Reign mod for OpenRA wiki!
 
-This mod is currently non-functional. Key game files will not be available. Please do not attempt to play this. But if you must...
+This mod uses the content files from the freely available Dark Reign demo release. Alternatively you can install the content files from the original and expansion CD's.
 
 ## Installing the mod
 
@@ -8,12 +8,24 @@ This mod is currently non-functional. Key game files will not be available. Plea
 - Unzip it and run `make all` (in the command line) on Windows and `make` on Unix systems.
 - Use `launch-game.cmd` on Windows and `launch-game.sh` on Unix systems to run Dark Reign.
 
-### Download
-The game can be bought from the following official places:
+## Installing the content
 
-* [GOG](https://www.gog.com/game/dark_reign_expansion)
+When you run the game, you will be prompted to install content from the original game.
 
-Or you can download the popular community 1.7 release:
+You can select Quick Install, which will retrieve the game files from a mirror of the freely available demo of Dark Reign.
 
-* [darkreign.ws](http://www.darkreign.ws/)
+You can also select Advanced Install, if you want to install from original game discs, or download tilesets and optional music.
 
+### Installing from Disc
+If you own the original CDs:
+
+1. Insert or mount the disc.
+2. Select "Advanced Install" from the Content manager menu.
+3. Select "Detect Disc or Installation".
+4. Your disc should show up in the menu. Select Continue to copy files.
+
+#### The "Install content" panel still shows up?
+
+You will also need the Tilesets, which are manually created at the current time. Click Advanced Install, and then click "Download" next to the Tilesets entry.
+
+Once this is complete, click "Continue" to start the game.
