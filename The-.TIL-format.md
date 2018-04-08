@@ -4,7 +4,13 @@ For each tileset, there are 16 types of base tile, with 8 art variations each. T
 
 ![Dark Reign editor showing tile types and corner types](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/dreditor.jpg)
 
-IceReaper has taken a look with the following comments:
+Note the selections R and 1 - 8 under the tile palette on the right. These are to select between the 8 different art variations for each tile. R is Random - it will paint a random art variation when you place tiles on the map.
+
+Some water tiles are animated.
+
+This mod doesn't use the .TIL files for the map tilesets. Instead all tile variations and types for each tileset has been screenshotted from the editor, and processed into an indexed format manually after the fact. It's for this reason that there's no smooth tile type edges in the mod - we don't have the source masks (or the implementation) for drawing a smooth transition between the two.
+
+IceReaper has taken a look at the .TIL format with the following comments:
 
 > The whole file is an uncompressed list of tiles, 24x24 grouped into chunks, every chunk preceded by an int.
 > 
