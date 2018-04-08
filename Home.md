@@ -18,7 +18,7 @@ You can select Quick Install, which will retrieve the game files from a mirror o
 
 ![Advanced install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install2.jpg)
 
-You can also select Advanced Install, if you want to install from original game discs, or download tilesets and optional music.
+You can also select Advanced Install, if you want to install from original game discs, or download optional tilesets and music.
 
 ### Installing from Disc
 If you own the original CDs:
@@ -29,9 +29,5 @@ If you own the original CDs:
 4. Your disc should show up in the menu. Select Continue to copy files.
 
 ![DR disc content install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install3.jpg)
-
-#### The "Install content" panel still shows up?
-
-You will also need the Tilesets, which are manually created at the current time. Click Advanced Install, and then click "Download" next to the Tilesets entry.
 
 Once this is complete, click "Continue" to start the game.
