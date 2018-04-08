@@ -11,7 +11,7 @@ OpenRA doesn't really support this yet. Instead for the DR mod, we have a single
 
 ### Water and Taelon resources
 
-![DR resources 1](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/resources.jpg) ![DR resources 2](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/resources2.jpg)
+![DR resources 1](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/resources.jpg) ![DR resources 2](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/resources2.jpg) ![DR credits](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drcredits.jpg)
 
 Resources in the original game were credits, water, and taelon. Water and Taelon have their own bars, and when the player fills up either bar, they get ~3000 credits.
 
