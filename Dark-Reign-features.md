@@ -1,5 +1,7 @@
 The original Dark Reign had several features that were quite unique. This page is intended to document these features for those unfamiliar with Dark Reign. Each of these features will need to be implemented at some point if this mod is to work like the original game.
 
+Detailed information on DR features can also be found in the [Tactics Engine](http://drogoganor.net/dr/te.pdf) and [Construction Kit](http://drogoganor.net/dr/ckmanual.pdf) PDFs.
+
 ### Building construction using Construction Rigs
 
 ![DR rig construction 1](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drrig.jpg)
