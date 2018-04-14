@@ -14,12 +14,16 @@ And dr_zaphod's unit & building values:
 
 ### Unit conversion
 
-Cost: (no change)
-Health: (no change)
-Build Time: (no change), but with BuildDurationModifier: 2486  (Manually calculated value to match the build time)
-View range: (no change)
-Movement speed: x10 definition value, feels ok, perhaps a little slow
-Attack damage: (no change)
-Reload delay: (no change), but feels too fast
-Projectile speed: (english.txt value (pix per frame)) * (1024 / 24) # WPos tile max div tile pixel size. Feels too fast.
-Projectile damage spread: (english.txt value (pix per frame)) * (1024 / 24) # WPos tile max div tile pixel size. Feels too large.
+| Property                 | Conversion                            | Comment
+| ------------------------ | ------------------------------------- | ------------- |
+| Cost                     | (no change)                           | 
+| Health                   | (no change)                           | 
+| Build Time               | (no change)                           | BuildDurationModifier: 2486  (Manually calculated value to match the build time)
+| View range               | (no change)                           | 
+| Movement speed           | x10 value                             | Feels ok, perhaps a little slow
+| Attack damage            | (no change)                           | 
+| Reload delay             | (no change)                           | Feels too fast
+| Projectile speed         | (value (pix per frame)) * (1024 / 24) | WPos tile max / tile pixel size. Feels too fast.
+| Projectile damage spread | (value (pix per frame)) * (1024 / 24) | WPos tile max / tile pixel size. Feels too large.
+
+Projectile speed, spread, and attack reload delay values are from [english.txt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/english.txt)
