@@ -1,4 +1,4 @@
-Unit, building, and weapon values for cost, HP, build time, movement speed, attack damage, attack speed are currently not all set up correctly to match the original game. But I have set up some units and their values correctly - note that movement speed, projectile speed, and reload speed are currently not matching the original values.
+Unit, building, and weapon values for reload delay, movement speed, build time, projectile speed and projectile damage spread are currently not all set up correctly to match the original game. But I have set up some units and their values correctly to match the original game.
 
 Building construction times are currently set very low for development purposes.
 
