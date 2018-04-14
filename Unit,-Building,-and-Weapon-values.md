@@ -24,6 +24,6 @@ And dr_zaphod's unit & building values:
 | Movement speed           | x10 value                             | Feels ok, perhaps a little slow
 | Build Time               | (no change)                           | BuildDurationModifier: 2486  (Manually calculated to match the build time)
 | Projectile speed         | (value (pix per frame)) * (1024 / 24) | WPos tile max / tile pixel size. Feels too fast.
-| Projectile damage spread | (value (pix per frame)) * (1024 / 24) | WPos tile max / tile pixel size. Feels too large.
+| Projectile damage spread | x16 value                             | Feels ok
 
 Projectile speed, spread, and attack reload delay values are from [english.txt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/english.txt)
