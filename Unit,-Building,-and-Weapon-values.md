@@ -1,4 +1,4 @@
-Unit, building, and weapon values for cost, HP, build time, movement speed, attack damage, attack speed are currently not all set up correctly.
+Unit, building, and weapon values for cost, HP, build time, movement speed, attack damage, attack speed are currently not all set up correctly to match the original game. But I have set up some units and their values correctly - note that movement speed, projectile speed, and reload speed are currently not matching the original values.
 
 Original unit values are taken from DARK\deftxtEx:
 
