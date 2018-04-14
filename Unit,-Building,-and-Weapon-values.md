@@ -18,11 +18,11 @@ And dr_zaphod's unit & building values:
 | ------------------------ | ------------------------------------- | ------------- |
 | Cost                     | (no change)                           | 
 | Health                   | (no change)                           | 
-| Build Time               | (no change)                           | BuildDurationModifier: 2486  (Manually calculated value to match the build time)
 | View range               | (no change)                           | 
-| Movement speed           | x10 value                             | Feels ok, perhaps a little slow
 | Attack damage            | (no change)                           | 
 | Reload delay             | (no change)                           | Feels too fast
+| Movement speed           | x10 value                             | Feels ok, perhaps a little slow
+| Build Time               | (no change)                           | BuildDurationModifier: 2486  (Manually calculated to match the build time)
 | Projectile speed         | (value (pix per frame)) * (1024 / 24) | WPos tile max / tile pixel size. Feels too fast.
 | Projectile damage spread | (value (pix per frame)) * (1024 / 24) | WPos tile max / tile pixel size. Feels too large.
 
