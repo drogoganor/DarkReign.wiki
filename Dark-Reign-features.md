@@ -25,7 +25,7 @@ In OpenRA, we just deposit these resources directly as credits.
 
 A unique feature of DR, the map also had an elevation layer. Firing from an elevated position had stat benefits. It was also used for line of sight calculations, and even rendered shadows as you can see in the example above.
 
-### No line of sight fog reveal
+### Line of sight fog reveal
 
 ![DR line of sight](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drlos.jpg)
 
