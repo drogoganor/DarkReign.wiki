@@ -7,7 +7,7 @@ Detailed information on DR features can also be found in the [Tactics Engine](ht
 ![DR rig construction 1](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drrig.jpg)
 ![DR rig construction 2](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drrig2.jpg)
 
-Building in the original had you pick a building from the build palette, place it, and having the rig move to the site and begin building - much like Starcraft or Warcraft.
+Building in the original had you pick a building from the build palette, place it, and having the rig move to the site and begin building - a bit like Starcraft or Warcraft.
 
 OpenRA doesn't really support this yet. Instead for the DR mod, we have a single, tough Construction Rig that can build and acts as a mobile base provider. Much like a commander in TA or Supcom.
 
