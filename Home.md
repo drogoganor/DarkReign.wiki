@@ -4,13 +4,13 @@ This mod uses the content files from the freely available Dark Reign demo releas
 
 ## Installing the mod
 
-- Download the latest version of the DarkReign repository from https://github.com/drogoganor/DarkReign/archive/DarkReign.zip.
+- Download the latest version of the DarkReign mod repository from https://github.com/drogoganor/DarkReign/archive/DarkReign.zip.
 - Unzip it and run `make all` (in the command line) on Windows and `make` on Unix systems.
 - Use `launch-game.cmd` on Windows and `launch-game.sh` on Unix systems to run Dark Reign.
 
 ## Installing the content
 
-When you run the game, you will be prompted to install content from the original game.
+When you run the game, you will be prompted to install content from the demo or the original game.
 
 ![Content install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install1.jpg)
 
@@ -31,3 +31,6 @@ If you own the original CDs:
 ![DR disc content install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install3.jpg)
 
 Once this is complete, click "Continue" to start the game.
+
+## Development Notes
+If you're developing on Windows with Visual Studio you'll probably need to set the OpenRA.Game command line arguments to "Game.Mod=dr Engine.ModSearchPaths=..\mods"
