@@ -9,6 +9,7 @@ Please be aware that this mod is not finished. Many features are incomplete or m
 
 The OpenRA engine is an open-source project, which is driven by volunteers contributing their efforts in their free time. If you wish to see additional features added to the OpenRA engine, you might want to consider getting involved in [contributing](https://github.com/OpenRA/OpenRA/wiki/Contributing) to the OpenRA project.
 
+* [OpenRA official site](https://www.openra.net/)
 * [OpenRA wiki](https://github.com/OpenRA/OpenRA/wiki)
 
 ### Dark Reign
