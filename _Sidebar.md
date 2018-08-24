@@ -4,7 +4,7 @@
 
 **The Mod** 📦 
 
-* [[Developer Notes]]
+* [[Mod Notes]]
 
 **Developers** :wrench:
 * **[Contributing to OpenRA](https://github.com/OpenRA/OpenRA/wiki/Contributing)** :heart:
