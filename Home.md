@@ -6,7 +6,7 @@ This mod uses the content files from the freely available Dark Reign demo releas
 
 You have two options for installing the mod. From an official release package, or compiling directly from the latest source.
 
-### From an official release
+### 1) From an official release
 
 Download the latest installer or portable archive from the [releases page](https://github.com/drogoganor/DarkReign/releases).
 
@@ -16,7 +16,7 @@ Please note for the Windows portable release: Windows places run restrictions on
 
 There's no easy workaround for this one at the moment, sorry.
 
-### From latest source
+### 2) From latest source
 
 1. Download the latest version of the DarkReign mod repository from https://github.com/drogoganor/DarkReign/archive/DarkReign.zip.
 2. Unzip it and run `make all` (in the command line) on Windows and `make` on Unix systems.
