@@ -11,7 +11,7 @@ When you first run the game, you will be prompted to do a Quick Install or an Ad
 
 This option will download and install game files from a mirror of the freely available Dark Reign demo release.
 
-Just click Quick Install, then once it has been downloaded and installed, click Continue to start the game.
+Just click Quick Install, then once files have been downloaded and installed, click Continue to start the game.
 
 ## Advanced Install
 
