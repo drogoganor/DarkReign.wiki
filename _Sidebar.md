@@ -1,4 +1,4 @@
-**Players** :game_die: 
+**Players** 🎮 
 * [[Installation]] :package:
 
 **Developers** :wrench:
