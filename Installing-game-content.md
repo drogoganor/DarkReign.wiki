@@ -2,11 +2,11 @@ This mod installs content from both the original and expansion game discs, or al
 
 When you first run the game, you will be prompted to install this game content.
 
-![Content install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install1.jpg)
+![Content install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install1.png)
 
 Click "Advanced Install" to proceed to this menu:
 
-![Advanced install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install2.jpg)
+![Advanced install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install2.png)
 
 ## Installing original game & expansion content
 
@@ -22,7 +22,7 @@ If you own the original CDs:
 2. Click the "Detect Disc or Installation" button on the Advanced Install menu.
 3. Your game disc should show up in the menu. Click Continue to copy files:
 
-![DR disc content install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install3.jpg)
+![DR disc content install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install3.png)
 
 Perform steps 1-4 for both the original and expansion game discs.
 
@@ -42,19 +42,19 @@ This package includes additional map tilesets, buildings, units, and sounds rele
 
 Click the Download button to the right of "Auran Extras" and it will download and install automatically.
 
-![Auran Extras content install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install4.jpg)
+![Auran Extras content install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install4.png)
 
-![Auran Extras installation](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install5.jpg)
+![Auran Extras installation](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install5.png)
 
 ## Proceeding to play the game
 
 Once you have installed all required content, click the Back button to proceed:
 
-![Continuing to the game](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install6.jpg)
+![Continuing to the game](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install6.png)
 
 Then press the Continue button to start the game:
 
-![Continuing to the game 2](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install7.jpg)
+![Continuing to the game 2](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install7.png)
 
 You should reach the main menu:
 
