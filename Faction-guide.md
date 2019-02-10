@@ -15,7 +15,7 @@ Otherwise read on below for an unfinished summary of the factions and units of D
 * [Xenite](#xenite)
 * [Shadowhand](#shadowhand)
 
-# Freedom Guard ![Freedom Guard Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard.png)
+# ![Freedom Guard Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard.png) Freedom Guard
 
 >A man with only the humblest of means will cling to life like a leech on a pig’s ass.
 >
@@ -72,7 +72,7 @@ Stalwart of the Freedom Guard cause, the Raider is armed with a laser rifle. Onc
 
 ### Outrider
 
-# Imperium ![Imperium Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium.png)
+# ![Imperium Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium.png) Imperium
 
 ### Guardian
 
@@ -104,7 +104,7 @@ Stalwart of the Freedom Guard cause, the Raider is armed with a laser rifle. Onc
 
 ### Sky Fortress
 
-# Xenite ![Xenite Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite.png)
+# ![Xenite Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite.png) Xenite
 
 ### Gant
 
@@ -120,7 +120,7 @@ Stalwart of the Freedom Guard cause, the Raider is armed with a laser rifle. Onc
 
 ### Avenger
 
-# Shadowhand ![Shadowhand Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand.png)
+# ![Shadowhand Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand.png) Shadowhand
 
 ### Reaper
 
