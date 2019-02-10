@@ -10,7 +10,7 @@ The mod does not include the original campaign maps and might never due to the c
 
 Thanks to the OpenRA developers and all involved in the project who have helped me create this mod.
 
-### Converting Dark Reign maps
+## Converting Dark Reign maps
 
 You can convert a multiplayer map by copying the DR map folder to the `engine` directory and running the following command:
 
