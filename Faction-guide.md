@@ -17,13 +17,6 @@ Otherwise read on below for an unfinished summary of the factions and units of D
 
 # ![Freedom Guard Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard.png) Freedom Guard
 
->A man with only the humblest of means will cling to life like a leech on a pig’s ass.
->
->But a man with nothing cannot know fear.
-
-_Unknown Freedom Guard Soldier_
-
-
 ## Units
 
 ### Raider
@@ -74,6 +67,8 @@ Stalwart of the Freedom Guard cause, the Raider is armed with a laser rifle. Onc
 
 # ![Imperium Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium.png) Imperium
 
+## Units
+
 ### Guardian
 
 ### Bion
@@ -106,6 +101,8 @@ Stalwart of the Freedom Guard cause, the Raider is armed with a laser rifle. Onc
 
 # ![Xenite Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite.png) Xenite
 
+## Units
+
 ### Gant
 
 ### Ranger
@@ -121,6 +118,8 @@ Stalwart of the Freedom Guard cause, the Raider is armed with a laser rifle. Onc
 ### Avenger
 
 # ![Shadowhand Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand.png) Shadowhand
+
+## Units
 
 ### Reaper
 
