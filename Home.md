@@ -2,8 +2,8 @@ Welcome to the Dark Reign mod for OpenRA!
 
 Please be aware that this mod is not finished. Many features are incomplete or missing entirely, and may take a long time to implement.
 
-* [[Installation]]
-* [[Installing Game Content]]
+* [[Installing the mod]]
+* [[Installing game content]]
 
 ### OpenRA
 
