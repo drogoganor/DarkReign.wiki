@@ -21,8 +21,6 @@ Otherwise read on below for an unfinished summary of the factions and units of D
 
 ### Raider
 
-Stalwart of the Freedom Guard cause, the Raider is armed with a laser rifle. Once the Phasing Facility is constructed, the Raider gains the ability to phase underground. 
-
 ### Mercenary
 
 ### Scout
