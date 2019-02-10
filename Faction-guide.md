@@ -12,12 +12,12 @@ Otherwise read on below for an unfinished summary of the factions and units of D
 
 ## The Factions
 
-* [Freedom Guard](#freedom-guard) 
-* [Imperium](#imperium)
-* [Xenite](#xenite)
-* [Shadowhand](#shadowhand)
+* [Freedom Guard](#-freedom-guard) 
+* [Imperium](#-imperium)
+* [Xenite](#-xenite)
+* [Shadowhand](#-shadowhand)
 
-# Freedom Guard ![Freedom Guard Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard.png)
+# ![Freedom Guard Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard.png) Freedom Guard
 
 ## Units
 
@@ -65,7 +65,7 @@ Otherwise read on below for an unfinished summary of the factions and units of D
 
 ### Outrider
 
-# Imperium ![Imperium Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium.png)
+# ![Imperium Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium.png) Imperium
 
 ## Units
 
@@ -99,7 +99,7 @@ Otherwise read on below for an unfinished summary of the factions and units of D
 
 ### Sky Fortress
 
-# Xenite ![Xenite Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite.png)
+# ![Xenite Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite.png) Xenite
 
 ## Units
 
@@ -117,7 +117,7 @@ Otherwise read on below for an unfinished summary of the factions and units of D
 
 ### Avenger
 
-# Shadowhand ![Shadowhand Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand.png)
+# ![Shadowhand Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand.png) Shadowhand
 
 ## Units
 
