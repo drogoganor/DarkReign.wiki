@@ -2,22 +2,17 @@ The original Dark Reign had several features that were quite unique. This page i
 
 Detailed information on DR features can also be found in the [Tactics Engine](http://drogoganor.net/dr/te.pdf) and [Construction Kit](http://drogoganor.net/dr/ckmanual.pdf) PDFs.
 
-### Building construction using Construction Rigs
-
-![DR rig construction 1](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drrig.jpg)
-![DR rig construction 2](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drrig2.jpg)
-
-Building in the original had you pick a building from the build palette, place it, and having the rig move to the site and begin building - much like Starcraft or Warcraft.
-
-OpenRA doesn't really support this yet. Instead for the DR mod, we have a single, tough Construction Rig that can build and acts as a mobile base provider. Something more like a commander in TA or Supcom.
-
 ### Water and Taelon resources
 
 ![DR resources 1](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/resources.jpg) ![DR resources 2](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/resources2.jpg) ![DR credits](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drcredits.jpg)
 
-Resources in the original game were credits, water, and taelon. Water and Taelon have their own bars, and when the player fills up either bar, they get ~3000 credits.
+[Issue#3](https://github.com/drogoganor/DarkReign/issues/3)
 
-In OpenRA, we just deposit these resources directly as credits.
+Resources in the original game were credits, water, and taelon. Water is harvested from fresh water springs, and when deposited at the Water Launch Pad, fills up the water meter. Once this water meter is filled, the player is credited with 3000 credits, and the water meter is depleted by a certain amount.
+
+In OpenRA, we just deposit these resources directly as credits for now.
+
+Taelon is harvested by freighters too, and when returned to power generators, fills up the Taelon meter. This Taelon increases the output of power generators by a significant amount. This is currently not implemented in any fashion in this mod.
 
 ### Tile elevation
 
@@ -35,7 +30,16 @@ DR has a unique way of calculating view through the fog. It considers trees, roc
 
 ![DR tile masking 1](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/masking.jpg) ![no masking](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/masking2.jpg)
 
-DR used masks to combine two tile types together as transition tiles. OpenRA doesn't support this yet.
+DR used masks to combine two tile types together as transition tiles. OpenRA doesn't support this yet, though there is a TerrainRenderer class which could be filled out to achieve this.
+
+The tile masking is used in several ways:
+- To blend between tiles, including shore edges
+- To render a shadow effect cast by nearby elevated (or depressed) terrain. Tiles in the shadowed area are rendered with a darkened palette, masked by the tile mask images.
+- To render darkened water tiles depending on tile elevation
+
+It should be noted that the DR map format has 4 values for each tile, representing the terrain value at each corner. The Tactics Engine uses this to devise whether a tile should be a corner or edge and mask tiles accordingly. Tile placement and unit navigation uses the tile corners, instead of the tile center like OpenRA does.
+
+For more information on how the original game tilesets work, see page 16 of the [Tactics Engine manual](http://drogoganor.net/dr/te.pdf).
 
 ### Unit orders menu
 
