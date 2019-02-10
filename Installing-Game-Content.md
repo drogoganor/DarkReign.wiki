@@ -12,8 +12,8 @@ Click "Advanced Install" to proceed to this menu:
 
 You have two options for installing the base game content:
 
-* [From original game discs](#from-original-game-discs) will install game content from CD's or mounted disc images.
-* [From GOG installation](#from-gog-installation) will install game content from CD's or mounted disc images.
+* [From original game discs](#from-original-game-discs) or,
+* [From a GOG installation](#from-gog-installation)
 
 ### From original game discs
 If you own the original CDs:
