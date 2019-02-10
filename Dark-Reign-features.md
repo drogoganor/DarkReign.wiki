@@ -5,7 +5,7 @@ Detailed information on DR features can also be found in the [Tactics Engine](ht
 
 Please note that this is not a comprehensive list and we may be aware of other missing Dark Reign features. Please examine the [Issues list](https://github.com/drogoganor/DarkReign/issues) if you wish to lodge an issue about a missing feature.
 
-## Features list
+# Features list
 
 * [Water and Taelon resources](#water-and-taelon-resources)
 * [Tile masking](#tile-masking)
@@ -13,7 +13,7 @@ Please note that this is not a comprehensive list and we may be aware of other m
 * [Line of sight fog reveal](#line-of-sight-fog-reveal)
 * [Unit orders menu](#unit-orders-menu)
 
-### Water and Taelon resources
+## Water and Taelon resources
 
 ![DR resources 1](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/resources.jpg) ![DR resources 2](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/resources2.jpg) ![DR credits](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drcredits.jpg)
 
@@ -25,7 +25,7 @@ In OpenRA, we just deposit these resources directly as credits for now.
 
 Taelon is harvested by freighters too, and when returned to power generators, fills up the Taelon meter. This Taelon increases the output of power generators by a significant amount. This is currently not implemented in any fashion in this mod.
 
-### Tile masking
+## Tile masking
 
 ![DR tile masking 1](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/masking.jpg) ![no masking](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/masking2.jpg)
 
@@ -40,7 +40,7 @@ It should be noted that the DR map format has 4 values for each tile, representi
 
 For more information on how the original game tilesets work, see page 16 of the Tactics Engine manual.
 
-### Tile elevation
+## Tile elevation
 
 ![Elevation example with shadows](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drelevation.jpg)
 
@@ -48,13 +48,13 @@ A unique feature of DR, the map also had an elevation layer. This is used in gen
 
 Tile elevation can even be used to render deeper water. Shadowing is also applied to the water depending on the depth.
 
-### Line of sight fog reveal
+## Line of sight fog reveal
 
 ![DR line of sight](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drlos.jpg)
 
 DR has a unique way of calculating view through the shroud. It considers trees, rocks, etc. and also elevation. OpenRA doesn't currently support this (that I know of).
 
-### Unit orders menu
+## Unit orders menu
 
 ![DR unit command menu](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drcommandmenu.jpg)
 
