@@ -1,4 +1,4 @@
-![DR logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drcoverart.png)
+![DR logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/drlogo.png)
 
 This mod was created in March 2018 after I discovered the [OpenRA](http://www.openra.net/) real-time strategy engine. In truth I am not a Dark Reign fanatic from way back but I have a friend who was, and having played a few LAN matches with him over the years I grew fond of DR.
 
