@@ -1,6 +1,6 @@
 **Players** 🎮 
 * [[Installation]] :package:
-* [[Game Content]] 💿 
+* [[Installing Game Content]] 💿 
 
 **The Mod** 📦 
 
