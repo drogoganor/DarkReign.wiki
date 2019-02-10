@@ -4,7 +4,7 @@
 
 **The Mod** 📦 
 
-* [[Mod Notes]]
+* [[About the mod]]
 
 **Original Dark Reign**
 * [[Dark Reign features]]
