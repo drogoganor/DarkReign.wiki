@@ -8,6 +8,8 @@ If you're looking for information on the factions, units and buildings in Dark R
 
 Otherwise read on below for an unfinished summary of the factions and units of Dark Reign.
 
+![Faction emblems](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logos.png)
+
 ## The Factions
 
 * [Freedom Guard](#freedom-guard) 
