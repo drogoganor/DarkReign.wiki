@@ -21,4 +21,4 @@ There's no easy workaround for this one at the moment, sorry.
 
 ## After installing
 
-When you run the game for the first time, you will be prompted to install [[Game Content]].
+When you run the game for the first time, you will be prompted to [[install game content]].
