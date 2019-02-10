@@ -8,11 +8,15 @@ Many questions still remain about how to implement certain features as summarize
 
 The mod does not include the original campaign maps and might never due to the complexity of some of the scripting which would need to be converted by hand to OpenRA's map format. However, there is a map importing feature to import multiplayer or single player maps - minus scripting, paths, etc.
 
-Thanks to the OpenRA developers and all involved in the project who have helped me create this mod.
+Thanks to the OpenRA developers and Dark Reign community members who have helped me create this mod!
+
+## The Dark Reign community
+
+A new [Discord channel](https://discord.gg/hJ2KtwX) has popped up and the old [darkreign.ws](https://darkreign.ws) community site has been revamped with an updated community release of the game. If you're interested in the original game and want to play some online multiplayer, feel free to join the Discord.
 
 ## Converting Dark Reign maps
 
-You can convert a multiplayer map by copying the DR map folder to the `engine` directory and running the following command:
+You can convert a multiplayer map to the OpenRA format by copying the DR map folder to the `engine` directory and running the following command:
 
 `OpenRA.Utility.exe dr --import-dr-map "MULTI/2drybed/2drybed.MAP"`
 
