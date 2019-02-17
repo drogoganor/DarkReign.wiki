@@ -1,4 +1,4 @@
-The Dark Reign OpenRA mod comes with a few utility features built in for handling maps.
+The Dark Reign OpenRA mod comes with a few utility features built in for handling maps. They are accessed by using the `OpenRA.Utility.exe` application.
 
 ## Converting original Dark Reign maps to OpenRA
 
