@@ -10,21 +10,9 @@ The mod does not include the original campaign maps and might never due to the c
 
 Thanks to the OpenRA developers and Dark Reign community members who have helped me create this mod!
 
-## The Dark Reign community
+## The original Dark Reign community
 
 A new [Discord channel](https://discord.gg/hJ2KtwX) has popped up and the old [darkreign.ws](https://darkreign.ws) community site has been revamped with an updated community release of the game. If you're interested in the original game and want to play some online multiplayer, feel free to join the Discord.
-
-## Converting Dark Reign maps
-
-You can convert a multiplayer map to the OpenRA format by copying the DR map folder to the `engine` directory and running the following command:
-
-`OpenRA.Utility.exe dr --import-dr-map "MULTI/2drybed/2drybed.MAP"`
-
-Or if you want to convert a single player map (excluding scripting, paths, etc), you can use the following:
-
-`OpenRA.Utility.exe dr --import-dr-campaign-map "FIXED/M01F/M01F.MAP"`
-
-This will convert the map and place the result in the main folder as `2drybed.oramap`, for example. Once converted, you must copy this map to your OpenRA Dark Reign maps folder at `<OpenRA Documents Directory>/maps/dr/<release version>/`
 
 ## Other OpenRA mods
 
