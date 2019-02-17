@@ -3,8 +3,8 @@
 * [[Installing game content]] 💿 
 
 **The Mod** 📦 
-
 * [[About the mod]]
+* [[Utility features]]
 
 **Original Dark Reign**
 * [[Dark Reign features]]
