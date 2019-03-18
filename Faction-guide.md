@@ -179,17 +179,31 @@ Otherwise read on below for an unfinished summary of the factions and units of D
 
 ### Gant
 
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/gant.png" width="164" height="164">
+
 ### Ranger
+
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/ranger.png" width="144" height="144">
 
 ### Power Spiker
 
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/powerspiker.png" width="144" height="144">
+
 ### Grendel
+
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/grendel.png" width="248" height="248">
 
 ### Grendel Rider
 
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/grendelrider.png" width="248" height="248">
+
 ### Rapid Armored Transport MkII
 
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/RATmk2.png" width="172" height="172">
+
 ### Avenger
+
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/avenger.png" width="196" height="196">
 
 # ![Shadowhand Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand.png) Shadowhand
 
@@ -197,12 +211,24 @@ Otherwise read on below for an unfinished summary of the factions and units of D
 
 ### Reaper
 
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/reaper.png" width="140" height="140">
+
 ### Gemini Tank
+
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/geminitank.png" width="124" height="124">
 
 ### Shadowblade
 
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shadowblade.png" width="136" height="136">
+
 ### Fury
+
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/fury.png" width="192" height="192">
 
 ### EMP Device
 
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/empdevice.png" width="112" height="152">
+
 ### Hades Bomber
+
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hadesbomber.png" width="228" height="228">
