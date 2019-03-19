@@ -48,7 +48,7 @@ Your main source of credits. Comes with a free Freighter like the Taelon Power G
 
 | | <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard"> F. Guard | <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17"> Xenite | <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14"> Imperium | <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15"> Shadowhand |
 | --- | --- | --- | --- | --- |
-| Cost | 1500 | N/A | " | " |
+| Cost | 1500 | N/A | 1500 | " |
 | HP | 750 | N/A | 900 | " |
 
 Produces infantry. Can be upgraded. You can build more than one and produce units in parallel.
