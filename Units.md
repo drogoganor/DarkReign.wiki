@@ -2,7 +2,7 @@ The original Dark Reign introduced two factions, the Freedom Guard and the Imper
 
 The expansion, Dark Reign: Rise of the Shadowhand, left the original factions unchanged but introduced two new factions, the Xenite and the Shadowhand. These new factions were based on the Freedom Guard and Imperium respectively, with some units dropped from the roster and new units added.
 
-Since the units are unique to each faction, this unit guide is grouped by faction. However, there are a few units common to all factions and a few special units, and they are in their own sections, below.
+Since the units are unique to each faction, this unit guide is grouped by faction. However, there are a few units common to all factions and a few special units, and they are in their own sections below.
 
 * [Common Units](#common-units)
 * [Faction Units](#faction-units)
