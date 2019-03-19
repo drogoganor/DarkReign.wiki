@@ -98,7 +98,7 @@ Cost: 1200
 
 HP: 1000
 
-Available only to the Freedom Guard, this building grants the Phasing ability to many units. This allows units to safely teleport underground at will but are immobile whilst phased. The Phasing Facility, once upgraded, allows more advanced phasing abilities and also periodically grants the player a Phase Runner - a subterranean APC. None of the phasing features are currently implemented in the mod.
+Available only to the Freedom Guard, this building grants the Phasing ability to many units. This allows units to teleport underground, but they are immobile whilst phased. The Phasing Facility, once upgraded, allows more advanced phasing abilities and also periodically grants the player a Phase Runner - a subterranean APC. None of the phasing features are currently implemented in the mod.
 
 ### Temporal Gate
 
