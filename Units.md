@@ -2,10 +2,11 @@ The original Dark Reign introduced two factions, the Freedom Guard and the Imper
 
 The expansion, Dark Reign: Rise of the Shadowhand, left the original factions unchanged but introduced two new factions, the Xenite and the Shadowhand. These new factions were based on the Freedom Guard and Imperium respectively, with some units dropped from the roster and new units added.
 
-Since the units are unique to each faction, this unit guide is grouped by faction. However, there are a few units common to all factions and they are in their own section, below.
+Since the units are unique to each faction, this unit guide is grouped by faction. However, there are a few units common to all factions and a few special units, and they are in their own sections, below.
 
 * [Common Units](#common-units)
-* [Faction Units](#common-units)
+* [Faction Units](#faction-units)
+* [Special Units](#special-units)
 
 # Common Units
 
@@ -224,11 +225,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/tankhunter.png" width="76" height="76">
 
+| | |
+| --- | --- |
+| Cost | 700 |
+| HP | 150 |
+
+A specialized tank destroyer armed with an electroshock. Works against infantry, too.
+
 ***
 
 ### Phase Tank <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/phasetank.png" width="78" height="78">
+
+| | |
+| --- | --- |
+| Cost | 600 |
+| HP | 166 |
+
+A sneaky tank which can phase underground. Armed with a double laser cannon which is good against infantry and some vehicles.
 
 ***
 
@@ -236,11 +251,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/flakjack.png" width="56" height="76">
 
+| | |
+| --- | --- |
+| Cost | 500 |
+| HP | 100 |
+
+The Freedom Guard's anti-air unit, created from a hastily-modified Construction Rig according to the manual.
+
 ***
 
 ### Triple Rail Hover Tank <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/triplerailtank.png" width="94" height="94">
+
+| | |
+| --- | --- |
+| Cost | 1300 |
+| HP | 200 |
+
+The Freedom Guard's best tank, the Triple Rail Hover Tank has a triple railgun and can traverse over water.
 
 ***
 
@@ -248,11 +277,12 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hellstormartillery.png" width="82" height="82">
 
-***
+| | |
+| --- | --- |
+| Cost | 1100 |
+| HP | 133 |
 
-### Phase Runner
-
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/phaserunner.png" width="82" height="82">
+With a range about four times as far as any other unit, the Hellstorm Artillery can rain death on the enemy from afar, assuming you have line of sight. Has a great splash damage radius and rate of fire but inflicting moderate damage, the Hellstorm Artillery is a weapon to be feared.
 
 ***
 
@@ -260,11 +290,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shockwave.png" width="80" height="80">
 
+| | |
+| --- | --- |
+| Cost | 4000 |
+| HP | 166 |
+
+The Freedom Guard's superweapon, the Shockwave is a one-time use earthquake weapon which emits a pulse of energy into the earth, initiating a shockwave which travels slowly through the earth, pulverizing anything in its path.
+
 ***
 
-### Water Contaminator <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### Water Contaminator <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/watercontaminator.png" width="84" height="84">
+
+| | |
+| --- | --- |
+| Cost | 10000 |
+| HP | 166 |
+
+The Water Contaminator can permanently render a fresh water spring useless. If, in a drawn out game you can contaminate the enemy's water wells, you will be at a decisive advantage. But the unit moves very slowly and has an exorbitant cost.
 
 ***
 
@@ -272,15 +316,35 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/skybike.png" width="80" height="80">
 
+| | |
+| --- | --- |
+| Cost | 800 |
+| HP | 100 |
+
+The Sky Bike is a cheap but effective air scout unit. It can fire against both air and ground but is most effective as a scout and for air defense. It has a magazine of 20 and must return to a rearming deck after expending its ammunition.
+
 ***
 
 ### Outrider <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/outrider.png" width="86" height="86">
 
+| | |
+| --- | --- |
+| Cost | 1400 |
+| HP | 200 |
+
+The Outrider is an airborne ground attack unit with a powerful missile payload. It has even less ammunition than the Sky Bike with just 10 missiles, but it is a hardy unit and a group of Outriders wielded well can cause severe damage to the enemy's vehicles or buildings.
+
 ***
 
 ## ![Imperium Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium.png) Imperium
+
+The cybernetically-enhanced soldiers and agents of the galactic government which holds in their grip all the known sources of fresh water in the galaxy. The Imperium's overweening prejudice and contempt towards the colony worlds has created a band of insurgents that now threaten to topple the galactic government. The Imperium seeks to use its vast resources and immense technological edge to stamp out their opposition.
+
+The Imperium have very strong vehicles and decent air with a limited selection of infantry units. They often use plasma and tachyon weapons as opposed to the Freedom Guard's lasers, railguns, and conventional arms. Some key units of the Imperium are the Plasma Tank, a very tough and fast medium tank, and the Cyclone, a powerful air unit. Imperium units and structures are generally more expensive than the Freedom Guard, but they are also more powerful.
+
+The Imperium also have two special buildings, the Temporal Gate and the Temporal Rift Creator. The Temporal Gate allows the player to teleport up to five units across the map (wherever the player has vision). The Temporal Rift Creator is a powerful superweapon that opens a rift vortex at a specified location, destroying everything in its radius.
 
 ***
 
@@ -288,11 +352,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/guardian.png" width="72" height="72">
 
+| | |
+| --- | --- |
+| Cost | 150 |
+| HP | 100 |
+
+The base trooper of the Imperium, the Guardian is armed with a laser rifle and is identical to the Raider.
+
 ***
 
 ### Bion <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/bion.png" width="72" height="72">
+
+| | |
+| --- | --- |
+| Cost | 350 |
+| HP | 150 |
+
+The Imperium's heavy trooper, the Bion is slow but armed with a plasma cannon which can attack both ground and air.
 
 ***
 
@@ -300,11 +378,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/exterminator.png" width="72" height="72">
 
+| | |
+| --- | --- |
+| Cost | 500 |
+| HP | 75 |
+
+A hovering unit with an acid attack which eats through enemy armor.
+
 ***
 
 ### Scout Runner <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/scoutrunner.png" width="72" height="72">
+
+| | |
+| --- | --- |
+| Cost | 500 |
+| HP | 150 |
+
+A fast hovering scout unit armed with a laser cannon.
 
 ***
 
@@ -312,11 +404,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/ITT.png" width="84" height="84">
 
+| | |
+| --- | --- |
+| Cost | 600 |
+| HP | 150 |
+
+The Imperium's armored troop carrier. It hovers over water and has a laser turret.
+
 ***
 
 ### Plasma Tank <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/plasmatank.png" width="66" height="66">
+
+| | |
+| --- | --- |
+| Cost | 700 |
+| HP | 250 |
+
+The Imperium's formidable medium hover tank. Armed with a plasma cannon, good armor, and great speed, the Plasma Tank is the backbone of most Imperium assault forces.
 
 ***
 
@@ -324,11 +430,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/amper.png" width="74" height="74">
 
+| | |
+| --- | --- |
+| Cost | 500 |
+| HP | 66 |
+
+The Imperium's version of a medic. The Amper shoots poison darts which heals infantry to full and stims them, but also inflicts them with a fatal poison which slowly drains their life.
+
 ***
 
 ### Mobile Air Defense (MAD) <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/MAD.png" width="78" height="78">
+
+| | |
+| --- | --- |
+| Cost | 800 |
+| HP | 150 |
+
+The Imperium's hovering anti-air vehicle.
 
 ***
 
@@ -336,11 +456,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shredder.png" width="66" height="62">
 
+| | |
+| --- | --- |
+| Cost | 700 |
+| HP | 100 |
+
+A terrible weapon against infantry - a horizontal circular saw hovering at waist height. The Imperium use this weapon to terrorize their enemies, but its real usefulness in combat is questionable.
+
 ***
 
 ### Hostage Taker <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hostagetaker.png" width="84" height="84">
+
+| | |
+| --- | --- |
+| Cost | 600 |
+| HP | 450 |
+
+The Hostage Taker can abduct enemy infantry and brainwash them into becoming a suicide bomber. If an enemy hostage is taken, after a certain amount of time a brainwashed Suicide Zombie will emerge from the Hostage Taker under the player's control. The Suicide Zombie is equivalent to the Martyr unit.
 
 ***
 
@@ -348,11 +482,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/tachiontank.png" width="84" height="84">
 
+| | |
+| --- | --- |
+| Cost | 1500 |
+| HP | 410 |
+
+The Tachyon Tank is the Imperium's top heavy tank. Although slow, the unit is very tough and has a powerful Tachyon weapon that is good against vehicles and buildings. It is also a hover unit. When amassed in number, the Tachyon Tank is a formidable force.
+
 ***
 
 ### S.C.A.R.A.B. <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/SCARAB.png" width="76" height="76">
+
+| | |
+| --- | --- |
+| Cost | 1300 |
+| HP | 133 |
+
+The S.C.A.R.A.B. is the Imperium's heavy artillery piece. Like the Hellstorm Artillery, it has a range over four times as far as any other unit and can be a serious ranged menace to the enemy. The S.C.A.R.A.B. can also retreat into its shell where it is very tough, but also moves slowly and cannot return fire.
 
 ***
 
@@ -360,11 +508,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/recondrone.png" width="72" height="72">
 
+| | |
+| --- | --- |
+| Cost | 400 |
+| HP | 66 |
+
+An unarmed flying scout drone.
+
 ***
 
 ### Cyclone <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/cyclone.png" width="100" height="100">
+
+| | |
+| --- | --- |
+| Cost | 1500 |
+| HP | 150 |
+
+A powerful air unit which can attack both air and ground with its neutron cannon weapon. The Cyclone has limited ammo with just 5 shots, and must return to a Rearming Deck after expending its payload.
 
 ***
 
@@ -372,9 +534,18 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/skyfortress.png" width="102" height="102">
 
+| | |
+| --- | --- |
+| Cost | 2500 |
+| HP | 266 |
+
+An aerial superweapon, the Sky Fortress has an extremely powerful charged weapon which takes a long time to recharge between shots. It does not need to return to the Rearming Deck but instead recharges its single shot slowly.
+
 ***
 
 ## ![Xenite Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite.png) Xenite
+
+The strange band of beastmasters, shamans and bio-futurists from a distant part of the galaxy who splintered off from the Freedom Guard to assert the rights of their people closer to their homeworlds. The Xenite have an odd mix of man, beast and machine. They are based on the Freedom Guard and have many of their units and buildings, but they also have powerful beast units trained at the Bio Compound (Training Facility equivalent). They also have a very powerful air unit with the Avenger and also have the Freedom Guard's Sky Bike.
 
 ***
 
@@ -382,11 +553,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/gant.png" width="82" height="82">
 
+| | |
+| --- | --- |
+| Cost | 250 |
+| HP | 150 |
+
+Aggressive warrior-beast of the Xenite, the Gant has large claws which it uses to attack enemies in melee range.
+
 ***
 
 ### Ranger <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/ranger.png" width="72" height="72">
+
+| | |
+| --- | --- |
+| Cost | 300 |
+| HP | 100 |
+
+The Xenite's animal trainer. While unarmed, the Ranger retains control of nearby Grendels which may otherwise go rogue.
 
 ***
 
@@ -394,11 +579,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/powerspiker.png" width="72" height="72">
 
+| | |
+| --- | --- |
+| Cost | 2800 |
+| HP | 100 |
+
+A special saboteur which can permanently sap an enemy power generator.
+
 ***
 
 ### Grendel <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/grendel.png" width="124" height="124">
+
+| | |
+| --- | --- |
+| Cost | 1100 |
+| HP | 250 |
+
+A terrible beast that can spit a deadly blast of energy at enemies. The Grendel can go rogue if there are no nearby Rangers or Grendel Riders.
 
 ***
 
@@ -406,11 +605,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/grendelrider.png" width="124" height="124">
 
+| | |
+| --- | --- |
+| Cost | 1700 |
+| HP | 300 |
+
+A terrible beast that can spit a deadly blast of energy at enemies, this time with an animal trainer riding on top, to prevent other Grendels going rogue.
+
 ***
 
 ### Rapid Armored Transport MkII <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/RATmk2.png" width="86" height="86">
+
+| | |
+| --- | --- |
+| Cost | 450 |
+| HP | 200 |
+
+The upgraded version of the Rapid Armored Transport, the RAT MkII now has a laser turret.
 
 ***
 
@@ -418,9 +631,20 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/avenger.png" width="98" height="98">
 
+| | |
+| --- | --- |
+| Cost | 2200 |
+| HP | 115 |
+
+The Xenite's exclusive air-to-ground bomber with a single-shot payload that can destroy almost anything.
+
 ***
 
 ## ![Shadowhand Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand.png) Shadowhand
+
+The mysterious cult of the Imperium ruling clan, the Shadowhand are the vanguard forces commanded from afar by the Imperium elite. The Shadowhand employ advanced technology and are even more mechanized and inhuman than the Imperium. The Shadowhand are known to take no prisoners and are feared even by the Imperium themselves.
+
+The Shadowhand have a very powerful infantry unit, the Reaper, which fires a neutron cannon. Their medium tank, the Gemini tank, is also very tough with good firepower. The Hades bomber too is a one-shot fighter-bomber which can inflict a lot of damage.
 
 ***
 
@@ -428,11 +652,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/reaper.png" width="70" height="70">
 
+| | |
+| --- | --- |
+| Cost | 400 |
+| HP | 175 |
+
+The Shadowhand's merciless robotic killer. Armed with a neutron cannon, the Reaper is more than a match for any enemy force.
+
 ***
 
 ### Gemini Tank <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/geminitank.png" width="62" height="62">
+
+| | |
+| --- | --- |
+| Cost | 700 |
+| HP | 340 |
+
+The sleek and formidable medium/heavy tank of the Shadowhand. The Gemini Tank can transform into a speedier configuration which is less powerful but moves faster.
 
 ***
 
@@ -440,11 +678,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shadowblade.png" width="68" height="68">
 
+| | |
+| --- | --- |
+| Cost | 700 |
+| HP | 115 |
+
+It's the Shredder but a little tougher and looks a bit nicer.
+
 ***
 
 ### Fury <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/fury.png" width="96" height="96">
+
+| | |
+| --- | --- |
+| Cost | 1600 |
+| HP | 400 |
+
+Battlemech trooper with a flame cannon and backup lasers. Very tough.
 
 ***
 
@@ -457,6 +709,31 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 ### Hades Bomber <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hadesbomber.png" width="114" height="114">
+
+| | |
+| --- | --- |
+| Cost | 2200 |
+| HP | 150 |
+
+Premier aerial bomber of the Shadowhand. Carries five bombs.
+
+***
+
+# Special Units
+
+These units didn't quite fit in with the rest.
+
+***
+
+### Phase Runner
+
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/phaserunner.png" width="82" height="82">
+
+| | |
+| --- | --- |
+| HP | 150 |
+
+A special APC which can move while phased underground. An upgraded Phasing Facility will periodically grant the player one of these.
 
 ***
 
