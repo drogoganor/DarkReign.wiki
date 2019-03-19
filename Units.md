@@ -704,6 +704,13 @@ Battlemech trooper with a flame cannon and backup lasers. Very tough.
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/empdevice.png" width="56" height="76">
 
+| | |
+| --- | --- |
+| HP | 2600 |
+| HP | 150 |
+
+A flying EMP bomb which can be detonated to temporarily disable enemy mechanical units and production.
+
 ***
 
 ### Hades Bomber <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
