@@ -111,7 +111,7 @@ Unarmed scout with cyborg legs. She can disguise as a tree or plant.
 | Cost | 700 |
 | HP | 100 |
 
-Your typical sniper unit. Can one-shot most infantry if standing still, but not so effective against a moving target.
+Your typical sniper unit. Can one-shot most infantry if standing still, but not so effective against a moving target. The Sniper can also disguise as a tree or plant.
 
 ***
 
