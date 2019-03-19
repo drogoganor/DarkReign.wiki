@@ -220,31 +220,31 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 ***
 
-### Tank Hunter
+### Tank Hunter <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/tankhunter.png" width="76" height="76">
 
 ***
 
-### Phase Tank
+### Phase Tank <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/phasetank.png" width="78" height="78">
 
 ***
 
-### Flak Jack
+### Flak Jack <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/flakjack.png" width="56" height="76">
 
 ***
 
-### Triple Rail Hover Tank
+### Triple Rail Hover Tank <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/triplerailtank.png" width="94" height="94">
 
 ***
 
-### Hellstorm Artillery
+### Hellstorm Artillery <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hellstormartillery.png" width="82" height="82">
 
@@ -256,25 +256,25 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 ***
 
-### Shockwave
+### Shockwave <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shockwave.png" width="80" height="80">
 
 ***
 
-### Water Contaminator
+### Water Contaminator <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/watercontaminator.png" width="84" height="84">
 
 ***
 
-### Sky Bike
+### Sky Bike <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/skybike.png" width="80" height="80">
 
 ***
 
-### Outrider
+### Outrider <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/outrider.png" width="86" height="86">
 
@@ -284,91 +284,91 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 ***
 
-### Guardian
+### Guardian <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/guardian.png" width="72" height="72">
 
 ***
 
-### Bion
+### Bion <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/bion.png" width="72" height="72">
 
 ***
 
-### Exterminator
+### Exterminator <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/exterminator.png" width="72" height="72">
 
 ***
 
-### Scout Runner
+### Scout Runner <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/scoutrunner.png" width="72" height="72">
 
 ***
 
-### Invader Troop Transport (ITT)
+### Invader Troop Transport (ITT) <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/ITT.png" width="84" height="84">
 
 ***
 
-### Plasma Tank
+### Plasma Tank <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/plasmatank.png" width="66" height="66">
 
 ***
 
-### Amper
+### Amper <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/amper.png" width="74" height="74">
 
 ***
 
-### Mobile Air Defense (MAD)
+### Mobile Air Defense (MAD) <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/MAD.png" width="78" height="78">
 
 ***
 
-### Shredder
+### Shredder <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shredder.png" width="66" height="62">
 
 ***
 
-### Hostage Taker
+### Hostage Taker <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hostagetaker.png" width="84" height="84">
 
 ***
 
-### Tachion Tank (alt. Tachyon Tank)
+### Tachion Tank (alt. Tachyon Tank) <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/tachiontank.png" width="84" height="84">
 
 ***
 
-### S.C.A.R.A.B.
+### S.C.A.R.A.B. <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/SCARAB.png" width="76" height="76">
 
 ***
 
-### Recon Drone
+### Recon Drone <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/recondrone.png" width="72" height="72">
 
 ***
 
-### Cyclone
+### Cyclone <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/cyclone.png" width="100" height="100">
 
 ***
 
-### Sky Fortress
+### Sky Fortress <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/skyfortress.png" width="102" height="102">
 
@@ -378,43 +378,43 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 ***
 
-### Gant
+### Gant <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/gant.png" width="82" height="82">
 
 ***
 
-### Ranger
+### Ranger <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/ranger.png" width="72" height="72">
 
 ***
 
-### Power Spiker
+### Power Spiker <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/powerspiker.png" width="72" height="72">
 
 ***
 
-### Grendel
+### Grendel <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/grendel.png" width="124" height="124">
 
 ***
 
-### Grendel Rider
+### Grendel Rider <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/grendelrider.png" width="124" height="124">
 
 ***
 
-### Rapid Armored Transport MkII
+### Rapid Armored Transport MkII <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/RATmk2.png" width="86" height="86">
 
 ***
 
-### Avenger
+### Avenger <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/avenger.png" width="98" height="98">
 
@@ -424,37 +424,37 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 ***
 
-### Reaper
+### Reaper <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/reaper.png" width="70" height="70">
 
 ***
 
-### Gemini Tank
+### Gemini Tank <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/geminitank.png" width="62" height="62">
 
 ***
 
-### Shadowblade
+### Shadowblade <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shadowblade.png" width="68" height="68">
 
 ***
 
-### Fury
+### Fury <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/fury.png" width="96" height="96">
 
 ***
 
-### EMP Device
+### EMP Device <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/empdevice.png" width="56" height="76">
 
 ***
 
-### Hades Bomber
+### Hades Bomber <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
 <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hadesbomber.png" width="114" height="114">
 
