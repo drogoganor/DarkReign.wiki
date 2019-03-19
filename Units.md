@@ -123,9 +123,9 @@ Your typical sniper unit. Can one-shot most infantry if standing still, but not 
 | Cost | 600 |
 | HP | 100 |
 
-> FOR THE CAUSE!!
-
 The Freedom Guard's suicide bomber unit. Moves fast and explodes in a large radius. Very effective but keep your own units clear of the blast.
+
+_FOR THE CAUSE!!_
 
 ***
 
@@ -222,61 +222,61 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 ### Tank Hunter
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/tankhunter.png" width="152" height="152">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/tankhunter.png" width="76" height="76">
 
 ***
 
 ### Phase Tank
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/phasetank.png" width="156" height="156">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/phasetank.png" width="78" height="78">
 
 ***
 
 ### Flak Jack
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/flakjack.png" width="112" height="152">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/flakjack.png" width="56" height="76">
 
 ***
 
 ### Triple Rail Hover Tank
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/triplerailtank.png" width="188" height="188">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/triplerailtank.png" width="94" height="94">
 
 ***
 
 ### Hellstorm Artillery
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hellstormartillery.png" width="164" height="164">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hellstormartillery.png" width="82" height="82">
 
 ***
 
 ### Phase Runner
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/phaserunner.png" width="164" height="164">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/phaserunner.png" width="82" height="82">
 
 ***
 
 ### Shockwave
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shockwave.png" width="120" height="120">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shockwave.png" width="80" height="80">
 
 ***
 
 ### Water Contaminator
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/watercontaminator.png" width="168" height="168">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/watercontaminator.png" width="84" height="84">
 
 ***
 
 ### Sky Bike
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/skybike.png" width="120" height="120">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/skybike.png" width="80" height="80">
 
 ***
 
 ### Outrider
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/outrider.png" width="172" height="172">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/outrider.png" width="86" height="86">
 
 ***
 
@@ -286,91 +286,91 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 ### Guardian
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/guardian.png" width="144" height="144">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/guardian.png" width="72" height="72">
 
 ***
 
 ### Bion
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/bion.png" width="144" height="144">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/bion.png" width="72" height="72">
 
 ***
 
 ### Exterminator
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/exterminator.png" width="144" height="144">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/exterminator.png" width="72" height="72">
 
 ***
 
 ### Scout Runner
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/scoutrunner.png" width="144" height="144">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/scoutrunner.png" width="72" height="72">
 
 ***
 
 ### Invader Troop Transport (ITT)
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/ITT.png" width="168" height="168">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/ITT.png" width="84" height="84">
 
 ***
 
 ### Plasma Tank
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/plasmatank.png" width="132" height="132">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/plasmatank.png" width="66" height="66">
 
 ***
 
 ### Amper
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/amper.png" width="148" height="148">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/amper.png" width="74" height="74">
 
 ***
 
 ### Mobile Air Defense (MAD)
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/MAD.png" width="156" height="156">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/MAD.png" width="78" height="78">
 
 ***
 
 ### Shredder
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shredder.png" width="132" height="124">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shredder.png" width="66" height="62">
 
 ***
 
 ### Hostage Taker
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hostagetaker.png" width="168" height="168">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hostagetaker.png" width="84" height="84">
 
 ***
 
 ### Tachion Tank (alt. Tachyon Tank)
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/tachiontank.png" width="168" height="168">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/tachiontank.png" width="84" height="84">
 
 ***
 
 ### S.C.A.R.A.B.
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/SCARAB.png" width="152" height="152">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/SCARAB.png" width="76" height="76">
 
 ***
 
 ### Recon Drone
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/recondrone.png" width="144" height="144">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/recondrone.png" width="72" height="72">
 
 ***
 
 ### Cyclone
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/cyclone.png" width="200" height="200">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/cyclone.png" width="100" height="100">
 
 ***
 
 ### Sky Fortress
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/skyfortress.png" width="204" height="204">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/skyfortress.png" width="102" height="102">
 
 ***
 
@@ -380,43 +380,43 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 ### Gant
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/gant.png" width="164" height="164">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/gant.png" width="82" height="82">
 
 ***
 
 ### Ranger
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/ranger.png" width="144" height="144">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/ranger.png" width="72" height="72">
 
 ***
 
 ### Power Spiker
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/powerspiker.png" width="144" height="144">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/powerspiker.png" width="72" height="72">
 
 ***
 
 ### Grendel
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/grendel.png" width="248" height="248">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/grendel.png" width="124" height="124">
 
 ***
 
 ### Grendel Rider
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/grendelrider.png" width="248" height="248">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/grendelrider.png" width="124" height="124">
 
 ***
 
 ### Rapid Armored Transport MkII
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/RATmk2.png" width="172" height="172">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/RATmk2.png" width="86" height="86">
 
 ***
 
 ### Avenger
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/avenger.png" width="196" height="196">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/avenger.png" width="98" height="98">
 
 ***
 
@@ -426,37 +426,37 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 ### Reaper
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/reaper.png" width="140" height="140">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/reaper.png" width="70" height="70">
 
 ***
 
 ### Gemini Tank
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/geminitank.png" width="124" height="124">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/geminitank.png" width="62" height="62">
 
 ***
 
 ### Shadowblade
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shadowblade.png" width="136" height="136">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shadowblade.png" width="68" height="68">
 
 ***
 
 ### Fury
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/fury.png" width="192" height="192">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/fury.png" width="96" height="96">
 
 ***
 
 ### EMP Device
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/empdevice.png" width="112" height="152">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/empdevice.png" width="56" height="76">
 
 ***
 
 ### Hades Bomber
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hadesbomber.png" width="228" height="228">
+<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hadesbomber.png" width="114" height="114">
 
 ***
 
