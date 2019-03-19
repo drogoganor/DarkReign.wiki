@@ -42,16 +42,16 @@ Supplies power to all your buildings. Low power will slow production and take de
 
 Your main source of credits. Comes with a free Freighter like the Taelon Power Generator. This freighter will try to locate the nearest fresh water spring to harvest from. Once full, the freighter returns to deposit the water in the Water Launch Pad. In the original Dark Reign, a separate water meter filled as water was deposited, and once full the player would be granted 3000 credits, and the meter depleted to begin again. In this mod currently, this separate meter is not implemented - water is deposited directly as credits. As such it has a great effect on the economy of the game as compared to the original.
 
-### Training Facility <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### Training Facility / Bio Compound <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-![Building](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/barrackshuman.png) ![Building](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/barrackscyborg.png)
+![Building](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/barrackshuman.png) ![Building](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/barrackscyborg.png) ![Building](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/biocompound.png)
 
 | | <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard"> F. Guard | <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17"> Xenite | <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14"> Imperium | <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15"> Shadowhand |
 | --- | --- | --- | --- | --- |
-| Cost | 1500 | N/A | 1500 | " |
-| HP | 750 | N/A | 900 | " |
+| Cost | 1500 | 1900 | 1500 | " |
+| HP | 750 | " | 900 | " |
 
-Produces infantry. Can be upgraded. You can build more than one and produce units in parallel.
+Produces infantry. Can be upgraded. You can build more than one and produce units in parallel. The Xenite version is called the Bio Compound and can train powerful beasts.
 
 ### Assembly Plant <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
@@ -172,15 +172,4 @@ Available only to Imperium and Shadowhand, this building periodically grants the
 | Cost | N/A | N/A | N/A | 1800 |
 | HP | N/A | N/A | N/A | 1000 |
 
-Shadowhand only, the Matrix is required to build advanced units.
-
-### Biological Compound <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
-
-![Building](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/biocompound.png)
-
-| | <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard"> F. Guard | <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17"> Xenite | <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14"> Imperium | <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15"> Shadowhand |
-| --- | --- | --- | --- | --- |
-| Cost | N/A | 1900 | N/A | N/A |
-| HP | N/A | 750 | N/A | N/A |
-
-The barracks of the Xenite. Trains infantry as well as powerful beasts. Can be upgraded like the Training Facility.
+Shadowhand only, the Matrix is required to build advanced units. It performs no other function.
