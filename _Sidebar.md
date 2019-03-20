@@ -1,6 +1,10 @@
-**Players** 🎮 
+**Getting Started** 📦
 * [[Installing the mod]] :package:
 * [[Installing game content]] 💿 
+
+**The Game** 🎮
+* [[Buildings]] 
+* [[Units]]
 
 **The Mod** 📦 
 * [[About the mod]]
