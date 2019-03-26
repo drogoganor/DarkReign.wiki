@@ -2,19 +2,24 @@ Welcome to the Dark Reign mod for OpenRA!
 
 Please be aware that this mod is not finished. Many features are incomplete or missing entirely, and may take a long time to implement.
 
+You will need both original and expansion CD's (or disc images), or a GOG install of the original + expansion, to play the mod.
+
 * [[Installing the mod]]
 * [[Installing game content]]
 
-### About the mod
+### The Game
+
+* [[Buildings]]
+* [[Units]]
+
+### The Mod
 
 * [[About the mod]]
 * [[Utility features]]
 
-### Dark Reign
+### Original Dark Reign
 
 This mod is driven by volunteer effort also. Are you a fan of Dark Reign? Do you have the time and the skills to address some of the many [issues](https://github.com/drogoganor/DarkReign/issues) and shortcomings of the mod? If so, feel free to join the Discord [![Discord](https://img.shields.io/discord/102860784329052160.svg)](https://discord.gg/3MKcGSW) and chat about it.
-
-* [[Dark Reign features]]
 
 ### OpenRA
 
