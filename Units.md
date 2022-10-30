@@ -1,6 +1,6 @@
-The original Dark Reign introduced two factions, the Freedom Guard and the Imperium. While the [[buildings]] of these factions are mostly functional mirrors of each other, the units of each faction are completely unique.
+The original DR introduced two factions, the Freedom Guard and the Imperium. While the [[buildings]] of these factions are mostly functional mirrors of each other, the units of each faction are completely unique.
 
-The expansion, Dark Reign: Rise of the Shadowhand, left the original factions unchanged but introduced two new factions, the Xenite and the Shadowhand. These new factions were based on the Freedom Guard and Imperium respectively, with some units dropped from the roster and new units added.
+The expansion left the original factions unchanged but introduced two new factions, the Xenite and the Shadowhand. These new factions were based on the Freedom Guard and Imperium respectively, with some units dropped from the roster and new units added.
 
 Since the units are unique to each faction, this unit guide is grouped by faction. However, there are a few units common to all factions and a few special units, and they are in their own sections below.
 
@@ -16,7 +16,7 @@ There are a few units common to all factions. Most importantly, the Construction
 
 ### Construction Rig
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/constructionrig.png" width="72" height="72">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/constructionrig.png" width="72" height="72">
 
 | | |
 | --- | --- |
@@ -29,7 +29,7 @@ Your base-building unit. Select a building, position in a valid spot and place i
 
 ### Freighter / Hover Freighter
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/freighter.png" width="88" height="88"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hoverfreighter.png" width="88" height="88">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/freighter.png" width="88" height="88"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/hoverfreighter.png" width="88" height="88">
 
 | | Freighter | Hover Freighter |
 | --- | --- | --- |
@@ -46,7 +46,7 @@ Water Launch Pads and Taelon Power Generators come with a free Freighter.
 
 Select a faction below to see a list of their units.
 
-![Faction emblems](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logos.png)
+![Faction emblems](https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logos.png)
 
 * [Freedom Guard](#-freedom-guard) 
 * [Imperium](#-imperium)
@@ -55,7 +55,7 @@ Select a faction below to see a list of their units.
 
 ***
 
-## ![Freedom Guard Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard.png) Freedom Guard
+## ![Freedom Guard Logo](https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard.png) Freedom Guard
 
 The rag-tag group of rebels and lunatics brought into being by the struggle to stop the Imperium from monopolizing the galaxy's fresh water supplies. The Freedom Guard's strength is in infantry, with many specialized infantry units including a sniper, scout, medic, martyr, mechanic and saboteur. Nonetheless they also have some powerful tank units including the most famous Triple Rail Hover Tank. They have two aircraft units - the light scout Sky Bike and the heavier ground-attack Outrider.
 
@@ -63,9 +63,9 @@ The Freedom Guard have the unique ability of phasing, made available by building
 
 ***
 
-### Raider <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Raider <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/raider.png" width="72" height="72">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/raider.png" width="72" height="72">
 
 | | |
 | --- | --- |
@@ -76,9 +76,9 @@ The basic trooper of the Freedom Guard. Armed with a laser rifle, the Raider is 
 
 ***
 
-### Mercenary <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
+### Mercenary <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/merc.png" width="72" height="72">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/merc.png" width="72" height="72">
 
 | | |
 | --- | --- |
@@ -89,9 +89,9 @@ The deluxe Freedom Guard trooper. Armed with a railgun, the Mercenary is good ag
 
 ***
 
-### Scout <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Scout <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/scout.png" width="68" height="68">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/scout.png" width="68" height="68">
 
 | | |
 | --- | --- |
@@ -102,9 +102,9 @@ Unarmed scout with cyborg legs. She can disguise as a tree or plant.
 
 ***
 
-### Sniper <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Sniper <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/sniper.png" width="68" height="68">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/sniper.png" width="68" height="68">
 
 | | |
 | --- | --- |
@@ -115,9 +115,9 @@ Your typical sniper unit. Can one-shot most infantry if standing still, but not 
 
 ***
 
-### Martyr <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
+### Martyr <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/martyr.png" width="72" height="72">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/martyr.png" width="72" height="72">
 
 | | |
 | --- | --- |
@@ -130,9 +130,9 @@ _FOR THE CAUSE!!_
 
 ***
 
-### Field Medic <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Field Medic <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/medic.png" width="64" height="64">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/medic.png" width="64" height="64">
 
 | | |
 | --- | --- |
@@ -143,9 +143,9 @@ A battlefield medic who can heal your infantry.
 
 ***
 
-### Mechanic <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Mechanic <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/mechanic.png" width="54" height="54">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/mechanic.png" width="54" height="54">
 
 | | |
 | --- | --- |
@@ -156,9 +156,9 @@ A mechanic who can repair your vehicles.
 
 ***
 
-### Saboteur <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Saboteur <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/saboteur.png" width="60" height="60">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/saboteur.png" width="60" height="60">
 
 | | |
 | --- | --- |
@@ -169,9 +169,9 @@ Saboteurs can infiltrate enemy buildings and slow production.
 
 ***
 
-### Infiltrator <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### Infiltrator <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/infiltrator.png" width="72" height="72">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/infiltrator.png" width="72" height="72">
 
 | | |
 | --- | --- |
@@ -182,9 +182,9 @@ Infiltrators can disguise as enemy personnel and infiltrate into enemy buildings
 
 ***
 
-### Spider Bike <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Spider Bike <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/spiderbike.png" width="88" height="72">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/spiderbike.png" width="88" height="72">
 
 | | |
 | --- | --- |
@@ -195,9 +195,9 @@ A fast scout unit that packs a punch. The Spider Bike comes with a double railgu
 
 ***
 
-### Rapid Armored Transport (RAT) <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
+### Rapid Armored Transport (RAT) <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/RAT.png" width="96" height="90">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/RAT.png" width="96" height="90">
 
 | | |
 | --- | --- |
@@ -208,9 +208,9 @@ An armored, stealthed troop carrier. Carries five infantry.
 
 ***
 
-### Skirmish Tank <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Skirmish Tank <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/skirmishtank.png" width="86" height="84">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/skirmishtank.png" width="86" height="84">
 
 | | |
 | --- | --- |
@@ -221,9 +221,9 @@ The Freedom Guard's medium tank. Great at wrecking vehicles and buildings.
 
 ***
 
-### Tank Hunter <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
+### Tank Hunter <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/tankhunter.png" width="76" height="76">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/tankhunter.png" width="76" height="76">
 
 | | |
 | --- | --- |
@@ -234,9 +234,9 @@ A specialized tank destroyer armed with an electroshock. Works against infantry,
 
 ***
 
-### Phase Tank <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Phase Tank <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/phasetank.png" width="78" height="78">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/phasetank.png" width="78" height="78">
 
 | | |
 | --- | --- |
@@ -247,9 +247,9 @@ A sneaky tank which can phase underground. Armed with a double laser cannon whic
 
 ***
 
-### Flak Jack <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Flak Jack <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/flakjack.png" width="56" height="76">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/flakjack.png" width="56" height="76">
 
 | | |
 | --- | --- |
@@ -260,9 +260,9 @@ The Freedom Guard's anti-air unit, created from a hastily-modified Construction 
 
 ***
 
-### Triple Rail Hover Tank <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
+### Triple Rail Hover Tank <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/triplerailtank.png" width="94" height="94">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/triplerailtank.png" width="94" height="94">
 
 | | |
 | --- | --- |
@@ -273,9 +273,9 @@ The Freedom Guard's best tank, the Triple Rail Hover Tank has a triple railgun a
 
 ***
 
-### Hellstorm Artillery <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Hellstorm Artillery <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hellstormartillery.png" width="82" height="82">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/hellstormartillery.png" width="82" height="82">
 
 | | |
 | --- | --- |
@@ -286,9 +286,9 @@ With a range about four times as far as any other unit, the Hellstorm Artillery 
 
 ***
 
-### Shockwave <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Shockwave <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shockwave.png" width="80" height="80">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/shockwave.png" width="80" height="80">
 
 | | |
 | --- | --- |
@@ -299,9 +299,9 @@ The Freedom Guard's superweapon, the Shockwave is a one-time use earthquake weap
 
 ***
 
-### Water Contaminator <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
+### Water Contaminator <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/watercontaminator.png" width="84" height="84">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/watercontaminator.png" width="84" height="84">
 
 | | |
 | --- | --- |
@@ -312,9 +312,9 @@ The Water Contaminator can permanently render a fresh water spring useless. If, 
 
 ***
 
-### Sky Bike <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Sky Bike <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/skybike.png" width="80" height="80">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/skybike.png" width="80" height="80">
 
 | | |
 | --- | --- |
@@ -325,9 +325,9 @@ The Sky Bike is a cheap but effective air scout unit. It can fire against both a
 
 ***
 
-### Outrider <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
+### Outrider <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-freedomguard-tiny.png" width="8" height="15" alt="Freedom Guard" title="Freedom Guard">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/outrider.png" width="86" height="86">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/outrider.png" width="86" height="86">
 
 | | |
 | --- | --- |
@@ -338,7 +338,7 @@ The Outrider is an airborne ground attack unit with a powerful missile payload. 
 
 ***
 
-## ![Imperium Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium.png) Imperium
+## ![Imperium Logo](https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium.png) Imperium
 
 The cybernetically-enhanced soldiers and agents of the galactic government which holds in their grip all the known sources of fresh water in the galaxy. The Imperium's overweening prejudice and contempt towards the colony worlds has created a band of insurgents that now threaten to topple the galactic government. The Imperium seeks to use its vast resources and immense technological edge to stamp out their opposition.
 
@@ -348,9 +348,9 @@ The Imperium also have two special buildings, the Temporal Gate and the Temporal
 
 ***
 
-### Guardian <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### Guardian <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/guardian.png" width="72" height="72">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/guardian.png" width="72" height="72">
 
 | | |
 | --- | --- |
@@ -361,9 +361,9 @@ The base trooper of the Imperium, the Guardian is armed with a laser rifle and i
 
 ***
 
-### Bion <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### Bion <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/bion.png" width="72" height="72">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/bion.png" width="72" height="72">
 
 | | |
 | --- | --- |
@@ -374,9 +374,9 @@ The Imperium's heavy trooper, the Bion is slow but armed with a plasma cannon wh
 
 ***
 
-### Exterminator <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### Exterminator <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/exterminator.png" width="72" height="72">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/exterminator.png" width="72" height="72">
 
 | | |
 | --- | --- |
@@ -387,9 +387,9 @@ A hovering unit with an acid attack which eats through enemy armor.
 
 ***
 
-### Scout Runner <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### Scout Runner <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/scoutrunner.png" width="72" height="72">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/scoutrunner.png" width="72" height="72">
 
 | | |
 | --- | --- |
@@ -400,9 +400,9 @@ A fast hovering scout unit armed with a laser cannon.
 
 ***
 
-### Invader Troop Transport (ITT) <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
+### Invader Troop Transport (ITT) <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/ITT.png" width="84" height="84">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/ITT.png" width="84" height="84">
 
 | | |
 | --- | --- |
@@ -413,9 +413,9 @@ The Imperium's armored troop carrier. It hovers over water and has a laser turre
 
 ***
 
-### Plasma Tank <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
+### Plasma Tank <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/plasmatank.png" width="66" height="66">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/plasmatank.png" width="66" height="66">
 
 | | |
 | --- | --- |
@@ -426,9 +426,9 @@ The Imperium's formidable medium hover tank. Armed with a plasma cannon, good ar
 
 ***
 
-### Amper <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
+### Amper <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/amper.png" width="74" height="74">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/amper.png" width="74" height="74">
 
 | | |
 | --- | --- |
@@ -439,9 +439,9 @@ The Imperium's version of a medic. The Amper shoots poison darts which heals inf
 
 ***
 
-### Mobile Air Defense (MAD) <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### Mobile Air Defense (MAD) <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/MAD.png" width="78" height="78">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/MAD.png" width="78" height="78">
 
 | | |
 | --- | --- |
@@ -452,9 +452,9 @@ The Imperium's hovering anti-air vehicle.
 
 ***
 
-### Shredder <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
+### Shredder <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shredder.png" width="66" height="62">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/shredder.png" width="66" height="62">
 
 | | |
 | --- | --- |
@@ -465,9 +465,9 @@ A terrible weapon against infantry - a horizontal circular saw hovering at waist
 
 ***
 
-### Hostage Taker <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
+### Hostage Taker <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hostagetaker.png" width="84" height="84">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/hostagetaker.png" width="84" height="84">
 
 | | |
 | --- | --- |
@@ -478,9 +478,9 @@ The Hostage Taker can abduct enemy infantry and brainwash them into becoming a s
 
 ***
 
-### Tachion Tank (alt. Tachyon Tank) <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
+### Tachion Tank (alt. Tachyon Tank) <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/tachiontank.png" width="84" height="84">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/tachiontank.png" width="84" height="84">
 
 | | |
 | --- | --- |
@@ -491,9 +491,9 @@ The Tachyon Tank is the Imperium's top heavy tank. Although slow, the unit is ve
 
 ***
 
-### S.C.A.R.A.B. <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### S.C.A.R.A.B. <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/SCARAB.png" width="76" height="76">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/SCARAB.png" width="76" height="76">
 
 | | |
 | --- | --- |
@@ -504,9 +504,9 @@ The S.C.A.R.A.B. is the Imperium's heavy artillery piece. Like the Hellstorm Art
 
 ***
 
-### Recon Drone <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### Recon Drone <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/recondrone.png" width="72" height="72">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/recondrone.png" width="72" height="72">
 
 | | |
 | --- | --- |
@@ -517,9 +517,9 @@ An unarmed flying scout drone.
 
 ***
 
-### Cyclone <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### Cyclone <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium"> <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/cyclone.png" width="100" height="100">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/cyclone.png" width="100" height="100">
 
 | | |
 | --- | --- |
@@ -530,9 +530,9 @@ A powerful air unit which can attack both air and ground with its neutron cannon
 
 ***
 
-### Sky Fortress <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
+### Sky Fortress <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-imperium-tiny.png" width="16" height="14" alt="Imperium" title="Imperium">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/skyfortress.png" width="102" height="102">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/skyfortress.png" width="102" height="102">
 
 | | |
 | --- | --- |
@@ -543,15 +543,15 @@ An aerial superweapon, the Sky Fortress has an extremely powerful charged weapon
 
 ***
 
-## ![Xenite Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite.png) Xenite
+## ![Xenite Logo](https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite.png) Xenite
 
 The strange band of beastmasters, shamans and bio-futurists from a distant part of the galaxy who splintered off from the Freedom Guard to assert the rights of their people closer to their homeworlds. The Xenite have an odd mix of man, beast and machine. They are based on the Freedom Guard and have many of their units and buildings, but they also have powerful beast units trained at the Bio Compound (Training Facility equivalent). They also have a very powerful air unit with the Avenger and also have the Freedom Guard's Sky Bike.
 
 ***
 
-### Gant <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Gant <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/gant.png" width="82" height="82">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/gant.png" width="82" height="82">
 
 | | |
 | --- | --- |
@@ -562,9 +562,9 @@ Aggressive warrior-beast of the Xenite, the Gant has large claws which it uses t
 
 ***
 
-### Ranger <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Ranger <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/ranger.png" width="72" height="72">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/ranger.png" width="72" height="72">
 
 | | |
 | --- | --- |
@@ -575,9 +575,9 @@ The Xenite's animal trainer. While unarmed, the Ranger retains control of nearby
 
 ***
 
-### Power Spiker <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Power Spiker <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/powerspiker.png" width="72" height="72">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/powerspiker.png" width="72" height="72">
 
 | | |
 | --- | --- |
@@ -588,9 +588,9 @@ A special saboteur which can permanently sap an enemy power generator.
 
 ***
 
-### Grendel <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Grendel <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/grendel.png" width="124" height="124">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/grendel.png" width="124" height="124">
 
 | | |
 | --- | --- |
@@ -601,9 +601,9 @@ A terrible beast that can spit a deadly blast of energy at enemies. The Grendel 
 
 ***
 
-### Grendel Rider <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Grendel Rider <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/grendelrider.png" width="124" height="124">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/grendelrider.png" width="124" height="124">
 
 | | |
 | --- | --- |
@@ -614,9 +614,9 @@ A terrible beast that can spit a deadly blast of energy at enemies, this time wi
 
 ***
 
-### Rapid Armored Transport MkII <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Rapid Armored Transport MkII <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/RATmk2.png" width="86" height="86">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/RATmk2.png" width="86" height="86">
 
 | | |
 | --- | --- |
@@ -627,9 +627,9 @@ The upgraded version of the Rapid Armored Transport, the RAT MkII now has a lase
 
 ***
 
-### Avenger <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
+### Avenger <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-xenite-tiny.png" width="11" height="17" alt="Xenite" title="Xenite">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/avenger.png" width="98" height="98">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/avenger.png" width="98" height="98">
 
 | | |
 | --- | --- |
@@ -640,7 +640,7 @@ The Xenite's exclusive air-to-ground bomber with a single-shot payload that can 
 
 ***
 
-## ![Shadowhand Logo](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand.png) Shadowhand
+## ![Shadowhand Logo](https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand.png) Shadowhand
 
 The mysterious cult of the Imperium ruling clan, the Shadowhand are the vanguard forces commanded from afar by the Imperium elite. The Shadowhand employ advanced technology and are even more mechanized and inhuman than the Imperium. The Shadowhand are known to take no prisoners and are feared even by the Imperium themselves.
 
@@ -648,9 +648,9 @@ The Shadowhand have a very powerful infantry unit, the Reaper, which fires a neu
 
 ***
 
-### Reaper <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### Reaper <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/reaper.png" width="70" height="70">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/reaper.png" width="70" height="70">
 
 | | |
 | --- | --- |
@@ -661,9 +661,9 @@ The Shadowhand's merciless robotic killer. Armed with a neutron cannon, the Reap
 
 ***
 
-### Gemini Tank <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### Gemini Tank <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/geminitank.png" width="62" height="62">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/geminitank.png" width="62" height="62">
 
 | | |
 | --- | --- |
@@ -674,9 +674,9 @@ The sleek and formidable medium/heavy tank of the Shadowhand. The Gemini Tank ca
 
 ***
 
-### Shadowblade <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### Shadowblade <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/shadowblade.png" width="68" height="68">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/shadowblade.png" width="68" height="68">
 
 | | |
 | --- | --- |
@@ -687,9 +687,9 @@ It's the Shredder but a little tougher and looks a bit nicer.
 
 ***
 
-### Fury <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### Fury <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/fury.png" width="96" height="96">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/fury.png" width="96" height="96">
 
 | | |
 | --- | --- |
@@ -700,9 +700,9 @@ Battlemech trooper with a flame cannon and backup lasers. Very tough.
 
 ***
 
-### EMP Device <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### EMP Device <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/empdevice.png" width="56" height="76">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/empdevice.png" width="56" height="76">
 
 | | |
 | --- | --- |
@@ -713,9 +713,9 @@ A flying EMP bomb which can be detonated to temporarily disable enemy mechanical
 
 ***
 
-### Hades Bomber <img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
+### Hades Bomber <img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/logo-shadowhand-tiny.png" width="14" height="15" alt="Shadowhand" title="Shadowhand">
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/hadesbomber.png" width="114" height="114">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/hadesbomber.png" width="114" height="114">
 
 | | |
 | --- | --- |
@@ -734,7 +734,7 @@ These units didn't quite fit in with the rest.
 
 ### Phase Runner
 
-<img src="https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/units/phaserunner.png" width="82" height="82">
+<img src="https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/units/phaserunner.png" width="82" height="82">
 
 | | |
 | --- | --- |
@@ -746,8 +746,8 @@ A special APC which can move while phased underground. An upgraded Phasing Facil
 
 ## Further reading
 
-If you're looking for more information on the factions, units and buildings in Dark Reign, you might find these links useful:
+If you're looking for more information on the factions, units and buildings in DR, you might find these links useful:
 
-* [Dark Reign Unit/Building FAQ by K.Teoh](https://gamefaqs.gamespot.com/pc/31005-dark-reign-the-future-of-war/faqs/6881)
-* [Dark Reign: Rise of the Shadowhand Unit/Building FAQ by MrPopoBH](https://gamefaqs.gamespot.com/pc/56597-dark-reign-expansion-rise-of-the-shadowhand/faqs/73758)
+* [DR Unit/Building FAQ by K.Teoh](https://gamefaqs.gamespot.com/pc/31005-dark-reign-the-future-of-war/faqs/6881)
+* [DR Expansion Unit/Building FAQ by MrPopoBH](https://gamefaqs.gamespot.com/pc/56597-dark-reign-expansion-rise-of-the-shadowhand/faqs/73758)
 * [This fun FAQ for Imperium only](http://dark.prophecy.tripod.com/DarkReign/imperium/units.html)
