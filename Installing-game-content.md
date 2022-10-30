@@ -1,8 +1,8 @@
-This mod installs content from the Dark Reign Demo.
+This mod installs content from the DR Demo.
 
 When you first run the game, you will be prompted to install this game content.
 
-![Content install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install1.png)
+![Content install prompt](https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/install1.png)
 
 Once you have installed the base game content, click Continue to return to the Advanced Install menu.
 
@@ -14,7 +14,7 @@ This package includes additional map tilesets, buildings, units, and sounds rele
 
 Click the Download button to the right of "Auran Extras" and it will download and install automatically.
 
-![Auran Extras content install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install4.png)
+![Auran Extras content install prompt](https://github.com/drogoganor/OpenDR/blob/master/mods/dr/reference/images/install4.png)
 
 ![Auran Extras installation](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install5.png)
 
