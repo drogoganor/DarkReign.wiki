@@ -14,7 +14,7 @@ This will convert the map and place the result in the main folder as `2drybed.or
 
 ## Mirroring a map
 
-You can mirror a Dark Reign OpenRA map along horizontal, vertical, or both axes. The mirroring tool will read the map content from the left half, top half, or top left quadrant respectively. Unfortunately for now, the map is read from and written to the built-in mod directory located at `<game install location>\mods\dr\maps`, so be sure to place your map there before using the utility. Also, ensure your map size is a multiple of two otherwise bad things might happen.
+You can mirror a DR OpenRA map along horizontal, vertical, or both axes. The mirroring tool will read the map content from the left half, top half, or top left quadrant respectively. Unfortunately for now, the map is read from and written to the built-in mod directory located at `<game install location>\mods\dr\maps`, so be sure to place your map there before using the utility. Also, ensure your map size is a multiple of two otherwise bad things might happen.
 
 ### Mirror a map vertically:
 
