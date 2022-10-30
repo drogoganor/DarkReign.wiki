@@ -1,36 +1,8 @@
-This mod installs content from both the original and expansion game discs, or alternatively a [GOG install](https://www.gog.com/game/dark_reign_expansion) of the original + expansion.
+This mod installs content from the Dark Reign Demo.
 
 When you first run the game, you will be prompted to install this game content.
 
 ![Content install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install1.png)
-
-Click "Advanced Install" to proceed to this menu:
-
-![Advanced install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install2.png)
-
-## Installing original game & expansion content
-
-You have two options for installing the base game content:
-
-* [From original game discs](#from-original-game-discs) or,
-* [From a GOG installation](#from-gog-installation)
-
-### From original game discs
-If you own the original CDs:
-
-1. Insert or mount the disc.
-2. Click the "Detect Disc or Installation" button on the Advanced Install menu.
-3. Your game disc should show up in the menu. Click Continue to copy files:
-
-![DR disc content install prompt](https://github.com/drogoganor/DarkReign/blob/master/mods/dr/reference/images/install3.png)
-
-Perform steps 1-4 for both the original and expansion game discs.
-
-### From GOG installation
-If you have a copy of the GOG release of Dark Reign + Expansion installed on your computer:
-
-1. Click the "Detect Disc or Installation" button on the Advanced Install window.
-2. Your GOG install should show up in the menu. Click Continue to copy files.
 
 Once you have installed the base game content, click Continue to return to the Advanced Install menu.
 
