@@ -1,8 +1,8 @@
-The Dark Reign OpenRA mod comes with a few utility features built in for handling maps. They are accessed by using the `OpenRA.Utility.exe` application.
+OpenDR comes with a few utility features built in for handling maps. They are accessed by using the `OpenRA.Utility.exe` application.
 
-## Converting original Dark Reign maps to OpenRA
+## Converting original DR maps to OpenRA
 
-You can convert an original Dark Reign multiplayer map to the OpenRA format by copying the DR map folder to the `engine` directory and running the following command:
+You can convert an original DR multiplayer map to the OpenRA format by copying the DR map folder to the `engine` directory and running the following command:
 
 `OpenRA.Utility.exe dr --import-dr-map "MULTI/2drybed/2drybed.MAP"`
 
